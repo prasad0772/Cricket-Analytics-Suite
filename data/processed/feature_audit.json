@@ -1,0 +1,26 @@
+{
+  "raw_rows": 119582,
+  "raw_matches": 516,
+  "raw_innings_counts": {
+    "1": 62561,
+    "2": 56896,
+    "3": 64,
+    "4": 61
+  },
+  "raw_corrupt_over_rows": 3,
+  "raw_corrupt_over_values": [
+    71,
+    181
+  ],
+  "raw_ball_gt_6_rows": 4145,
+  "after_first_innings_rows": 62561,
+  "after_valid_over_rows": 62561,
+  "dropped_incomplete_matches": 21,
+  "team_strength_global_mean": 161.81,
+  "clean_rows": 46295,
+  "clean_matches": 495,
+  "clean_target_min": 71,
+  "clean_target_max": 263,
+  "clean_target_mean": 162.38,
+  "min_balls_filter": 30
+}

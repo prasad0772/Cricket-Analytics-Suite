@@ -1,0 +1,69 @@
+{
+  "optimizer": "Optuna TPE",
+  "model": "Ridge",
+  "metric": "5-Fold GroupKFold CV MAE",
+  "best_alpha": 198.38,
+  "best_cv_mae": 12.777,
+  "trials": [
+    {
+      "trial": 0,
+      "alpha": 6.646,
+      "cv_mae": 12.8216
+    },
+    {
+      "trial": 1,
+      "alpha": 355.724,
+      "cv_mae": 12.7857
+    },
+    {
+      "trial": 2,
+      "alpha": 78.515,
+      "cv_mae": 12.7894
+    },
+    {
+      "trial": 3,
+      "alpha": 31.257,
+      "cv_mae": 12.807
+    },
+    {
+      "trial": 4,
+      "alpha": 1.469,
+      "cv_mae": 12.8253
+    },
+    {
+      "trial": 5,
+      "alpha": 1.469,
+      "cv_mae": 12.8253
+    },
+    {
+      "trial": 6,
+      "alpha": 0.747,
+      "cv_mae": 12.8259
+    },
+    {
+      "trial": 7,
+      "alpha": 198.38,
+      "cv_mae": 12.777
+    },
+    {
+      "trial": 8,
+      "alpha": 31.792,
+      "cv_mae": 12.8067
+    },
+    {
+      "trial": 9,
+      "alpha": 66.556,
+      "cv_mae": 12.7928
+    },
+    {
+      "trial": 10,
+      "alpha": 405.471,
+      "cv_mae": 12.7903
+    },
+    {
+      "trial": 11,
+      "alpha": 376.227,
+      "cv_mae": 12.7876
+    }
+  ]
+}

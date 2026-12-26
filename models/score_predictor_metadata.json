@@ -1,0 +1,137 @@
+{
+  "best_model": "Ridge",
+  "best_ridge_alpha": 198.38,
+  "feature_columns": [
+    "batting_team",
+    "bowling_team",
+    "balls_bowled",
+    "balls_remaining",
+    "total_score",
+    "wickets_in_hand",
+    "current_run_rate",
+    "prev_30_runs",
+    "prev_30_wickets",
+    "prev_30_dot_balls",
+    "prev_30_boundaries",
+    "bat_team_prior_avg",
+    "bowl_team_prior_conceded"
+  ],
+  "teams": [
+    "Australia",
+    "Bangladesh",
+    "England",
+    "India",
+    "New Zealand",
+    "Pakistan",
+    "South Africa",
+    "Sri Lanka",
+    "West Indies"
+  ],
+  "min_balls": 30,
+  "max_balls": 120,
+  "cqr_margin": 5.12,
+  "quantile_80_coverage": 0.6791,
+  "phase_intervals": {
+    "early_middle (5-10 ov)": {
+      "q10": -39.09,
+      "q90": 32.45
+    },
+    "late_middle (10-15 ov)": {
+      "q10": -24.06,
+      "q90": 27.26
+    },
+    "death (15-20 ov)": {
+      "q10": -13.69,
+      "q90": 13.8
+    }
+  },
+  "team_strengths": {
+    "global_mean": 161.81,
+    "batting_strength": {
+      "England": 175.05,
+      "Australia": 175.8,
+      "South Africa": 174.0,
+      "Sri Lanka": 159.4,
+      "West Indies": 145.65,
+      "New Zealand": 180.55,
+      "India": 169.9,
+      "Bangladesh": 159.7,
+      "Pakistan": 159.15
+    },
+    "bowling_conceded": {
+      "Australia": 151.4,
+      "New Zealand": 166.8,
+      "Pakistan": 154.15,
+      "England": 166.35,
+      "South Africa": 166.35,
+      "Sri Lanka": 179.95,
+      "India": 164.75,
+      "Bangladesh": 173.7,
+      "West Indies": 182.25
+    }
+  },
+  "shap_feature_names": [
+    "cat__batting_team_Bangladesh",
+    "cat__batting_team_England",
+    "cat__batting_team_India",
+    "cat__batting_team_New Zealand",
+    "cat__batting_team_Pakistan",
+    "cat__batting_team_South Africa",
+    "cat__batting_team_Sri Lanka",
+    "cat__batting_team_West Indies",
+    "cat__bowling_team_Bangladesh",
+    "cat__bowling_team_England",
+    "cat__bowling_team_India",
+    "cat__bowling_team_New Zealand",
+    "cat__bowling_team_Pakistan",
+    "cat__bowling_team_South Africa",
+    "cat__bowling_team_Sri Lanka",
+    "cat__bowling_team_West Indies",
+    "num__balls_bowled",
+    "num__balls_remaining",
+    "num__total_score",
+    "num__wickets_in_hand",
+    "num__current_run_rate",
+    "num__prev_30_runs",
+    "num__prev_30_wickets",
+    "num__prev_30_dot_balls",
+    "num__prev_30_boundaries",
+    "num__bat_team_prior_avg",
+    "num__bowl_team_prior_conceded"
+  ],
+  "shap_background_mean": [
+    0.053333,
+    0.093333,
+    0.136667,
+    0.09,
+    0.16,
+    0.13,
+    0.146667,
+    0.09,
+    0.086667,
+    0.13,
+    0.113333,
+    0.113333,
+    0.136667,
+    0.083333,
+    0.106667,
+    0.12,
+    0.081758,
+    -0.081758,
+    0.017341,
+    -0.100044,
+    -0.097227,
+    -0.036247,
+    0.010296,
+    -0.020326,
+    -0.07382,
+    -0.110915,
+    -0.071794
+  ],
+  "test_metrics": {
+    "mae": 15.594,
+    "rmse": 20.479,
+    "r2": 0.6376
+  },
+  "cv_mae_mean": 12.777
+}

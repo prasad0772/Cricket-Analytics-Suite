@@ -1,0 +1,59 @@
+{
+  "players_count": 79,
+  "features": [
+    "Mat",
+    "Inns",
+    "NO",
+    "Runs",
+    "Ave",
+    "BF",
+    "SR",
+    "100",
+    "50",
+    "0"
+  ],
+  "hopkins_statistic": 0.7575,
+  "selected_k": 2,
+  "best_silhouette": 0.3682,
+  "k_sweep": [
+    {
+      "k": 2,
+      "inertia": 510.707,
+      "silhouette": 0.3682
+    },
+    {
+      "k": 3,
+      "inertia": 413.513,
+      "silhouette": 0.2373
+    },
+    {
+      "k": 4,
+      "inertia": 357.164,
+      "silhouette": 0.2361
+    },
+    {
+      "k": 5,
+      "inertia": 312.737,
+      "silhouette": 0.1935
+    },
+    {
+      "k": 6,
+      "inertia": 286.445,
+      "silhouette": 0.1994
+    },
+    {
+      "k": 7,
+      "inertia": 262.226,
+      "silhouette": 0.2143
+    }
+  ],
+  "cluster_counts": {
+    "0": 19,
+    "1": 60
+  },
+  "dendrogram_features": [
+    "Ave",
+    "BF",
+    "SR"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "best_model": "LogisticRegression",
+  "teams": [
+    "CSK",
+    "DC",
+    "DD",
+    "GL",
+    "KKR",
+    "KTK",
+    "KXIP",
+    "MI",
+    "PW",
+    "RCB",
+    "RPS",
+    "RR",
+    "SRH"
+  ],
+  "feature_columns": [
+    "batting_team",
+    "bowling_team",
+    "runs_needed",
+    "balls_remaining",
+    "wickets_in_hand",
+    "current_run_rate",
+    "required_run_rate",
+    "rrr_crr_diff",
+    "target"
+  ],
+  "test_metrics": {
+    "roc_auc": 0.8636,
+    "log_loss": 0.465,
+    "brier": 0.1484,
+    "accuracy": 0.7928
+  }
+}

@@ -1,0 +1,149 @@
+Player_Id,Runs,Balls_Faced,Innings,Fours,Sixes,Dot_Balls,Dismissals,Strike_Rate,Runs_Per_Innings,Batting_Avg,Boundary_Pct,Dot_Ball_Pct,Player_Name,Batting_Hand,DOB,Country,cluster,archetype
+8,4100,3162,131,359,148,1121,89,129.66,31.3,46.07,16.03,35.45,V Kohli,Right_Hand,5-Nov-88,India,1,Elite Volume Scorers
+21,4098,2964,143,360,160,988,101,138.26,28.66,40.57,17.54,33.33,SK Raina,Left_Hand,27-Nov-86,India,1,Elite Volume Scorers
+57,3874,2952,137,323,164,1038,98,131.23,28.28,39.53,16.5,35.16,RG Sharma,Right_Hand,30-Apr-87,India,1,Elite Volume Scorers
+40,3634,2948,130,422,51,1087,97,123.27,27.95,37.46,16.04,36.87,G Gambhir,Left_Hand,14-Oct-81,India,1,Elite Volume Scorers
+162,3422,2266,91,278,251,1005,64,151.02,37.6,53.47,23.35,44.35,CH Gayle,Left_Hand,21-Sep-79,West Indies,1,Elite Volume Scorers
+46,3390,2653,130,341,104,1022,93,127.78,26.08,36.45,16.77,38.52,RV Uthappa,Right_Hand,11-Nov-85,India,1,Elite Volume Scorers
+187,3373,2383,100,338,134,893,75,141.54,33.73,44.97,19.81,37.47,DA Warner,Left_Hand,27-Oct-86,Australia,1,Elite Volume Scorers
+20,3270,2366,128,236,140,757,67,138.21,25.55,48.81,15.89,31.99,MS Dhoni,Right_Hand,7-Jul-81,India,1,Elite Volume Scorers
+110,3257,2187,109,275,140,661,72,148.93,29.88,45.24,18.98,30.22,AB de Villiers,Right_Hand,17-Feb-84,South Africa,1,Elite Volume Scorers
+42,3082,2555,112,348,62,1010,82,120.63,27.52,37.59,16.05,39.53,S Dhawan,Left_Hand,5-Dec-85,India,1,Elite Volume Scorers
+31,2761,1894,122,230,141,660,77,145.78,22.63,35.86,19.59,34.85,YK Pathan,Right_Hand,17-Nov-82,India,1,Elite Volume Scorers
+41,2728,1768,104,334,106,672,82,154.3,26.23,33.27,24.89,38.01,V Sehwag,Right_Hand,20-Oct-78,India,3,Aggressive Power Hitters
+85,2675,2232,89,285,51,840,58,119.85,30.06,46.12,15.05,37.63,AM Rahane,Right_Hand,6-Jun-88,India,1,Elite Volume Scorers
+32,2547,1819,91,250,121,740,68,140.02,27.99,37.46,20.4,40.68,SR Watson,Right_Hand,17-Jun-81,Australia,1,Elite Volume Scorers
+88,2542,2054,121,256,60,745,88,123.76,21.01,28.89,15.38,36.27,KD Karthik,Right_Hand,1-Jun-85,India,1,Elite Volume Scorers
+185,2511,2044,99,237,89,882,78,122.85,25.36,32.19,15.95,43.15,M Vijay,Right_Hand,1-Apr-84,India,1,Elite Volume Scorers
+2,2434,1884,92,248,106,824,76,129.19,26.46,32.03,18.79,43.74,BB McCullum,Right_Hand,27-Sep-81,New Zealand,1,Elite Volume Scorers
+9,2427,2233,95,255,44,924,64,108.69,25.55,37.92,13.39,41.38,JH Kallis,Right_Hand,16-Oct-75,South Africa,1,Elite Volume Scorers
+27,2335,1796,105,174,133,757,89,130.01,22.24,26.24,17.09,42.15,Yuvraj Singh,Left_Hand,12-Dec-81,India,1,Elite Volume Scorers
+133,2329,1962,78,295,29,794,50,118.71,29.86,46.58,16.51,40.47,SR Tendulkar,Right_Hand,24-Apr-73,India,1,Elite Volume Scorers
+208,2325,1846,100,198,76,625,71,125.95,23.25,32.75,14.84,33.86,AT Rayudu,Right_Hand,23-Sep-85,India,1,Elite Volume Scorers
+100,2213,1680,61,230,73,628,43,131.73,36.28,51.47,18.04,37.38,SE Marsh,Left_Hand,9-Jul-83,Australia,1,Elite Volume Scorers
+6,2170,1895,82,268,28,797,56,114.51,26.46,38.75,15.62,42.06,R Dravid,Right_Hand,11-Jan-73,India,1,Elite Volume Scorers
+147,2146,1612,77,213,109,738,67,133.13,27.87,32.03,19.98,45.78,DR Smith,Right_Hand,12-Apr-83,West Indies,1,Elite Volume Scorers
+53,2065,1499,80,238,92,682,65,137.76,25.81,31.77,22.01,45.5,AC Gilchrist,Left_Hand,14-Nov-71,Australia,3,Aggressive Power Hitters
+154,1993,1601,73,123,78,502,47,124.48,27.3,42.4,12.55,31.36,JP Duminy,Left_Hand,14-Apr-84,South Africa,1,Elite Volume Scorers
+19,1977,1622,58,198,52,617,40,121.89,34.09,49.42,15.41,38.04,MEK Hussey,Left_Hand,27-May-75,Australia,1,Elite Volume Scorers
+221,1959,1331,96,131,125,494,57,147.18,20.41,34.37,19.23,37.11,KA Pollard,Right_Hand,12-May-87,West Indies,3,Aggressive Power Hitters
+17,1927,1691,100,248,27,750,75,113.96,19.27,25.69,16.26,44.35,PA Patel,Left_Hand,9-Mar-85,India,2,Consistent Anchors
+96,1819,1540,83,169,52,604,60,118.12,21.92,30.32,14.35,39.22,MK Pandey,Right_Hand,10-Sep-89,India,2,Consistent Anchors
+64,1802,1475,78,200,39,573,44,122.17,23.1,40.95,16.2,38.85,DPMD Jayawardene,Right_Hand,27-May-77,Sri Lanka,2,Consistent Anchors
+26,1687,1398,68,195,27,526,50,120.67,24.81,33.74,15.88,37.63,KC Sangakkara,Left_Hand,27-Oct-77,Sri Lanka,2,Consistent Anchors
+35,1574,1298,98,112,53,445,55,121.26,16.06,28.62,12.71,34.28,RA Jadeja,Left_Hand,6-Dec-88,India,2,Consistent Anchors
+320,1480,1027,60,100,74,320,37,144.11,24.67,40.0,16.94,31.16,DA Miller,Left_Hand,10-Jun-89,South Africa,3,Aggressive Power Hitters
+183,1474,1250,88,119,76,584,58,117.92,16.75,25.41,15.6,46.72,NV Ojha,Right_Hand,20-Jul-83,India,2,Consistent Anchors
+23,1441,1219,65,154,28,467,37,118.21,22.17,38.95,14.93,38.31,S Badrinath,Right_Hand,30-Aug-80,India,2,Consistent Anchors
+104,1400,1125,63,122,43,411,31,124.44,22.22,45.16,14.67,36.53,BJ Hodge,Right_Hand,29-Dec-74,Australia,2,Consistent Anchors
+1,1349,1280,56,137,42,616,38,105.39,24.09,35.5,13.98,48.12,SC Ganguly,Left_Hand,8-Jul-72,India,2,Consistent Anchors
+87,1324,1175,66,121,28,448,32,112.68,20.06,41.38,12.68,38.13,MK Tiwary,Right_Hand,14-Nov-85,India,2,Consistent Anchors
+62,1323,1004,67,110,49,358,50,131.77,19.75,26.46,15.84,35.66,WP Saha,Right_Hand,24-Oct-84,India,2,Consistent Anchors
+4,1322,1084,61,90,60,408,32,121.96,21.67,41.31,13.84,37.64,DJ Hussey,Right_Hand,15-Jul-77,Australia,2,Consistent Anchors
+254,1304,1054,51,145,40,453,40,123.72,25.57,32.6,17.55,42.98,AJ Finch,Right_Hand,17-Nov-86,Australia,2,Consistent Anchors
+303,1287,1010,45,109,38,331,31,127.43,28.6,41.52,14.55,32.77,F du Plessis,Right_Hand,13-Jul-84,South Africa,2,Consistent Anchors
+71,1262,1009,81,102,48,396,44,125.07,15.58,28.68,14.87,39.25,DJ Bravo,Right_Hand,7-Oct-83,West Indies,2,Consistent Anchors
+306,1231,911,47,112,33,274,24,135.13,26.19,51.29,15.92,30.08,SPD Smith,Right_Hand,2-Jun-89,India,2,Consistent Anchors
+79,1218,1027,63,84,44,367,36,118.6,19.33,33.83,12.46,35.74,SS Tiwary,Left_Hand,30-Dec-89,India,2,Consistent Anchors
+135,1153,1021,50,140,24,466,32,112.93,23.06,36.03,16.06,45.64,TM Dilshan,Right_Hand,14-Oct-76,Sri Lanka,2,Consistent Anchors
+29,1137,953,81,87,37,346,41,119.31,14.04,27.73,13.01,36.31,IK Pathan,Left_Hand,27-Oct-84,India,0,Developing / Support Batters
+18,1107,805,32,121,44,333,30,137.52,34.59,36.9,20.5,41.37,ML Hayden,Left_Hand,29-Oct-71,Australia,3,Aggressive Power Hitters
+351,1040,873,48,80,38,335,42,119.13,21.67,24.76,13.52,38.37,SV Samson,Right_Hand,11-Nov-94,India,2,Consistent Anchors
+52,1017,829,54,66,46,316,25,122.68,18.83,40.68,13.51,38.12,LRPL Taylor,Right_Hand,8-Mar-84,New Zealand,2,Consistent Anchors
+158,1001,746,36,91,40,278,22,134.18,27.81,45.5,17.56,37.27,KP Pietersen,Right_Hand,27-Jun-80,South Africa,2,Consistent Anchors
+54,985,839,52,77,37,329,38,117.4,18.94,25.92,13.59,39.21,Y Venugopal Rao,Right_Hand,26-Feb-82,India,2,Consistent Anchors
+109,974,688,67,61,55,229,33,141.57,14.54,29.52,16.86,33.28,JA Morkel,Left_Hand,10-Jun-81,South Africa,2,Consistent Anchors
+56,974,750,36,74,41,277,27,129.87,27.06,36.07,15.33,36.93,A Symonds,Right_Hand,9-Jun-75,Australia,2,Consistent Anchors
+10,954,764,45,76,36,269,19,124.87,21.2,50.21,14.66,35.21,CL White,Right_Hand,18-Aug-83,Australia,2,Consistent Anchors
+383,942,740,22,99,36,323,20,127.3,42.82,47.1,18.24,43.65,LMP Simmons,Right_Hand,25-Jan-85,West Indies,1,Elite Volume Scorers
+236,924,753,48,113,14,306,24,122.71,19.25,38.5,16.87,40.64,Mandeep Singh,Right_Hand,18-Dec-91,India,2,Consistent Anchors
+305,918,568,42,76,56,208,38,161.62,21.86,24.16,23.24,36.62,GJ Maxwell,Right_Hand,14-Oct-88,Australia,3,Aggressive Power Hitters
+97,886,810,36,83,31,383,30,109.38,24.61,29.53,14.07,47.28,HH Gibbs,Right_Hand,23-Feb-74,South Africa,2,Consistent Anchors
+339,877,686,37,96,20,265,31,127.84,23.7,28.29,16.91,38.63,KK Nair,Right_Hand,6-Dec-91,India,2,Consistent Anchors
+214,798,716,39,93,23,354,26,111.45,20.46,30.69,16.2,49.44,MS Bisla,Right_Hand,27-Dec-84,India,2,Consistent Anchors
+216,789,649,41,66,32,273,31,121.57,19.24,25.45,15.1,42.06,EJG Morgan,Left_Hand,10-Sep-86,England,2,Consistent Anchors
+260,788,641,45,79,33,284,28,122.93,17.51,28.14,17.47,44.31,MA Agarwal,Right_Hand,16-Feb-91,India,2,Consistent Anchors
+50,783,549,75,76,40,226,37,142.62,10.44,21.16,21.13,41.17,Harbhajan Singh,Right_Hand,3-Jul-80,India,3,Aggressive Power Hitters
+44,768,532,30,84,39,251,28,144.36,25.6,27.43,23.12,47.18,ST Jayasuriya,Left_Hand,30-Jun-69,Sri Lanka,3,Aggressive Power Hitters
+74,739,667,29,94,9,296,26,110.79,25.48,28.42,15.44,44.38,GC Smith,Left_Hand,1-Feb-81,South Africa,2,Consistent Anchors
+345,728,562,32,72,26,244,25,129.54,22.75,29.12,17.44,43.42,M Vohra,Right_Hand,18-Jul-93,India,2,Consistent Anchors
+355,726,550,26,90,21,228,23,132.0,27.92,31.57,20.18,41.45,Q de Kock,Left_Hand,17-Dec-92,South Africa,3,Aggressive Power Hitters
+354,725,577,30,61,24,202,23,125.65,24.17,31.52,14.73,35.01,KL Rahul,Right_Hand,18-Apr-92,India,2,Consistent Anchors
+191,692,551,39,42,28,177,19,125.59,17.74,36.42,12.7,32.12,AD Mathews,Right_Hand,2-Jun-87,Sri Lanka,2,Consistent Anchors
+163,692,553,39,59,23,202,27,125.14,17.74,25.63,14.83,36.53,MC Henriques,Right_Hand,1-Feb-87,Australia,2,Consistent Anchors
+255,688,532,49,53,26,190,23,129.32,14.04,29.91,14.85,35.71,STR Binny,Right_Hand,3-Jun-84,India,2,Consistent Anchors
+178,676,575,39,55,26,243,27,117.57,17.33,25.04,14.09,42.26,TL Suman,Right_Hand,15-Dec-83,India,2,Consistent Anchors
+48,672,578,50,55,20,224,32,116.26,13.44,21.0,12.98,38.75,AM Nayar,Left_Hand,8-Oct-83,India,0,Developing / Support Batters
+197,663,544,36,59,19,199,27,121.88,18.42,24.56,14.34,36.58,GJ Bailey,Right_Hand,7-Sep-82,Australia,2,Consistent Anchors
+237,626,476,44,47,23,145,24,131.51,14.23,26.08,14.71,30.46,KM Jadhav,Right_Hand,26-Mar-85,India,2,Consistent Anchors
+157,604,462,29,69,19,196,18,130.74,20.83,33.56,19.05,42.42,JD Ryder,Left_Hand,6-Aug-84,New Zealand,2,Consistent Anchors
+334,574,333,25,48,37,111,18,172.37,22.96,31.89,25.53,33.33,AD Russell,Right_Hand,29-Apr-88,West Indies,3,Aggressive Power Hitters
+161,531,453,22,39,16,160,18,117.22,24.14,29.5,12.14,35.32,RS Bopara,Right_Hand,4-May-85,England,2,Consistent Anchors
+171,514,473,38,43,10,184,19,108.67,13.53,27.05,11.21,38.9,M Manhas,Right_Hand,12-Oct-79,India,0,Developing / Support Batters
+67,513,449,64,49,15,191,30,114.25,8.02,17.1,14.25,42.54,PP Chawla,Left_Hand,24-Dec-88,India,0,Developing / Support Batters
+204,506,402,22,34,23,146,6,125.87,23.0,84.33,14.18,36.32,OA Shah,Right_Hand,22-Oct-78,England,2,Consistent Anchors
+308,503,377,35,46,18,134,21,133.42,14.37,23.95,16.98,35.54,SA Yadav,Right_Hand,14-Sep-90,India,2,Consistent Anchors
+167,501,419,23,60,20,218,15,119.57,21.78,33.4,19.09,52.03,PC Valthaty,Right_Hand,7-Dec-83,India,2,Consistent Anchors
+276,497,384,31,44,15,126,17,129.43,16.03,29.24,15.36,32.81,Shakib Al Hasan,Left_Hand,24-Mar-87,Bangladesh,2,Consistent Anchors
+310,473,333,39,32,23,106,19,142.04,12.13,24.89,16.52,31.83,JP Faulkner,Right_Hand,29-Apr-90,Australia,2,Consistent Anchors
+393,469,385,20,43,22,173,19,121.82,23.45,24.68,16.88,44.94,SS Iyer,Right_Hand,6-Dec-94,India,2,Consistent Anchors
+101,423,339,19,56,10,151,20,124.78,22.26,21.15,19.47,44.54,SA Asnodkar,Right_Hand,29-Mar-84,India,2,Consistent Anchors
+280,421,311,30,23,26,117,16,135.37,14.03,26.31,15.76,37.62,NLTC Perera,Left_Hand,3-Apr-89,Sri Lanka,2,Consistent Anchors
+25,417,306,19,49,11,112,16,136.27,21.95,26.06,19.61,36.6,JR Hopes,Right_Hand,24-Oct-78,Australia,3,Aggressive Power Hitters
+192,409,360,28,39,5,134,13,113.61,14.61,31.46,12.22,37.22,J Botha,Right_Hand,2-May-82,South Africa,0,Developing / Support Batters
+266,401,361,23,24,18,146,9,111.08,17.43,44.56,11.63,40.44,AL Menaria,Left_Hand,29-Oct-90,India,0,Developing / Support Batters
+63,399,351,33,33,15,146,20,113.68,12.09,19.95,13.68,41.6,LR Shukla,Right_Hand,6-May-81,India,0,Developing / Support Batters
+11,394,309,23,32,13,107,14,127.51,17.13,28.14,14.56,34.63,MV Boucher,Right_Hand,3-Dec-76,South Africa,2,Consistent Anchors
+203,390,392,22,50,4,189,16,99.49,17.73,24.38,13.78,48.21,CA Pujara,Right_Hand,25-Jan-88,India,0,Developing / Support Batters
+321,388,306,21,39,13,119,6,126.8,18.48,64.67,16.99,38.89,Azhar Mahmood,Right_Hand,28-Feb-75,Pakistan,2,Consistent Anchors
+372,379,278,15,32,21,121,12,136.33,25.27,31.58,19.06,43.53,CJ Anderson,Left_Hand,13-Dec-90,New Zealand,3,Aggressive Power Hitters
+374,379,311,29,23,17,104,22,121.86,13.07,17.23,12.86,33.44,AR Patel,Left_Hand,20-Jan-94,India,0,Developing / Support Batters
+112,375,318,25,35,9,117,16,117.92,15.0,23.44,13.84,36.79,DB Ravi Teja,Right_Hand,5-Sep-87,India,0,Developing / Support Batters
+65,368,292,20,34,18,139,20,126.03,18.4,18.4,17.81,47.6,S Sohal,Right_Hand,10-Nov-87,India,2,Consistent Anchors
+329,342,276,24,36,9,103,14,123.91,14.25,24.43,16.3,37.32,Gurkeerat Singh,Right_Hand,29-Jun-90,India,2,Consistent Anchors
+258,341,297,22,17,13,97,11,114.81,15.5,31.0,10.1,32.66,DT Christian,Right_Hand,4-May-83,Australia,0,Developing / Support Batters
+14,332,308,55,22,17,151,31,107.79,6.04,10.71,12.66,49.03,P Kumar,Right_Hand,2-Oct-86,India,0,Developing / Support Batters
+89,326,270,46,24,12,100,23,120.74,7.09,14.17,13.33,37.04,R Bhatia,Right_Hand,22-Oct-79,India,0,Developing / Support Batters
+284,326,235,21,26,15,77,12,138.72,15.52,27.17,17.45,32.77,RN ten Doeschate,Right_Hand,30-Jun-80,Netherlands,2,Consistent Anchors
+275,321,306,16,25,8,122,2,104.9,20.06,160.5,10.78,39.87,JEC Franklin,Left_Hand,7-Nov-80,New Zealand,0,Developing / Support Batters
+207,321,250,24,37,11,115,21,128.4,13.38,15.29,19.2,46.0,AP Tare,Right_Hand,7-Nov-87,India,2,Consistent Anchors
+95,304,263,22,23,16,120,10,115.59,13.82,30.4,14.83,45.63,DB Das,Right_Hand,22-Sep-86,India,0,Developing / Support Batters
+81,304,274,41,20,9,106,22,110.95,7.41,13.82,10.58,38.69,R Vinay Kumar,Right_Hand,12-Feb-84,India,0,Developing / Support Batters
+139,302,246,16,25,13,104,11,122.76,18.88,27.45,15.45,42.28,LA Pomersbach,Left_Hand,28-Sep-84,Australia,2,Consistent Anchors
+262,300,302,20,32,9,158,15,99.34,15.0,20.0,13.58,52.32,UBT Chand,Right_Hand,26-Mar-93,India,0,Developing / Support Batters
+394,295,216,24,15,16,71,23,136.57,12.29,12.83,14.35,32.87,DJ Hooda,Right_Hand,19-Apr-95,India,2,Consistent Anchors
+362,295,241,20,15,18,98,15,122.41,14.75,19.67,13.69,40.66,DJG Sammy,Right_Hand,20-Dec-83,West Indies,2,Consistent Anchors
+136,291,314,43,25,3,130,23,92.68,6.77,12.65,8.92,41.4,A Mishra,Right_Hand,24-Nov-82,India,0,Developing / Support Batters
+199,285,260,20,20,9,102,9,109.62,14.25,31.67,11.15,39.23,Y Nagar,Right_Hand,6-Jan-90,India,0,Developing / Support Batters
+350,285,171,20,18,17,46,7,166.67,14.25,40.71,20.47,26.9,CH Morris,Right_Hand,30-Apr-87,South Africa,3,Aggressive Power Hitters
+55,282,267,20,33,5,119,18,105.62,14.1,15.67,14.23,44.57,VVS Laxman,Right_Hand,1-Nov-74,India,0,Developing / Support Batters
+325,280,194,23,16,15,59,8,144.33,12.17,35.0,15.98,30.41,A Ashish Reddy,Right_Hand,24-Feb-91,India,2,Consistent Anchors
+340,280,315,21,23,1,134,13,88.89,13.33,21.54,7.62,42.54,GH Vihari,Right_Hand,13-Oct-93,India,0,Developing / Support Batters
+93,280,251,21,28,7,105,12,111.55,13.33,23.33,13.94,41.83,B Chipli,Right_Hand,27-Jan-83,India,0,Developing / Support Batters
+224,278,194,12,45,6,92,12,143.3,23.17,23.17,26.29,47.42,MJ Lumb,Left_Hand,12-Feb-80,England,3,Aggressive Power Hitters
+209,270,231,24,22,6,87,15,116.88,11.25,18.0,12.12,37.66,R Sathish,Right_Hand,14-Jan-81,India,0,Developing / Support Batters
+166,268,235,28,13,12,89,14,114.04,9.57,19.14,10.64,37.87,KV Sharma,Left_Hand,23-Oct-87,India,0,Developing / Support Batters
+33,259,250,22,22,6,112,17,103.6,11.77,15.24,11.2,44.8,M Kaif,Right_Hand,1-Dec-80,India,0,Developing / Support Batters
+407,255,184,14,23,11,67,11,138.59,18.21,23.18,18.48,36.41,JC Buttler,Right_Hand,8-Sep-90,England,2,Consistent Anchors
+132,241,253,16,26,2,117,10,95.26,15.06,24.1,11.07,46.25,SP Goswami,Left_Hand,18-May-89,India,0,Developing / Support Batters
+28,237,186,11,25,8,81,10,127.42,21.55,23.7,17.74,43.55,SM Katich,Left_Hand,21-Aug-75,Australia,2,Consistent Anchors
+231,237,208,17,24,8,97,15,113.94,13.94,15.8,15.38,46.63,MD Mishra,Right_Hand,9-Feb-84,India,0,Developing / Support Batters
+201,231,239,36,22,2,98,18,96.65,6.42,12.83,10.04,41.0,R Ashwin,Right_Hand,17-Sep-86,India,0,Developing / Support Batters
+253,225,197,14,9,14,80,7,114.21,16.07,32.14,11.68,40.61,MR Marsh,Right_Hand,20-Oct-91,Australia,0,Developing / Support Batters
+24,218,231,16,17,9,122,15,94.37,13.62,14.53,11.26,52.81,K Goel,Left_Hand,24-Dec-86,India,0,Developing / Support Batters
+211,217,211,15,19,5,91,11,102.84,14.47,19.73,11.37,43.13,AA Jhunjhunwala,Right_Hand,1-Dec-82,India,0,Developing / Support Batters
+322,209,162,19,16,9,61,10,129.01,11.0,20.9,15.43,37.65,P Negi,Left_Hand,6-Jan-93,India,2,Consistent Anchors
+241,203,156,7,9,13,57,5,130.13,29.0,40.6,14.1,36.54,PD Collingwood,Right_Hand,26-May-76,England,2,Consistent Anchors
+420,198,152,10,19,6,56,8,130.26,19.8,24.75,16.45,36.84,RR Pant,Left_Hand,4-Oct-97,India,2,Consistent Anchors
+38,198,214,27,14,6,100,20,92.52,7.33,9.9,9.35,46.73,SK Warne,Right_Hand,13-Sep-69,Australia,0,Developing / Support Batters
+107,196,165,10,27,3,80,9,118.79,19.6,21.78,18.18,48.48,SP Fleming,Left_Hand,1-Apr-73,New Zealand,2,Consistent Anchors
+169,194,167,16,13,7,62,9,116.17,12.12,21.56,11.98,37.13,AS Raut,Right_Hand,3-Mar-87,India,0,Developing / Support Batters
+103,193,161,7,30,2,75,7,119.88,27.57,27.57,19.88,46.58,Salman Butt,Left_Hand,7-Oct-84,Pakistan,2,Consistent Anchors
+114,192,178,10,26,3,95,8,107.87,19.2,24.0,16.29,53.37,YV Takawale,Right_Hand,5-Nov-84,India,2,Consistent Anchors
+229,183,173,11,22,1,68,10,105.78,16.64,18.3,13.29,39.31,FY Fazal,Left_Hand,7-Sep-85,India,0,Developing / Support Batters
+82,179,154,18,13,5,54,9,116.23,9.94,19.89,11.69,35.06,AB Agarkar,Right_Hand,4-Dec-77,India,0,Developing / Support Batters
+360,169,150,13,17,6,76,10,112.67,13.0,16.9,15.33,50.67,CM Gautam,Right_Hand,8-Mar-86,India,0,Developing / Support Batters
+94,166,158,32,14,3,68,17,105.06,5.19,9.76,10.76,43.04,DW Steyn,Right_Hand,27-Jun-83,South Africa,0,Developing / Support Batters
+331,164,167,10,15,2,72,3,98.2,16.4,54.67,10.18,43.11,PA Reddy,Right_Hand,11-Feb-91,India,0,Developing / Support Batters
+210,159,171,13,14,1,69,7,92.98,12.23,22.71,8.77,40.35,R McLaren,Left_Hand,9-Feb-83,South Africa,0,Developing / Support Batters
+299,154,154,31,15,3,73,12,100.0,4.97,12.83,11.69,47.4,B Kumar,Right_Hand,5-Feb-90,India,0,Developing / Support Batters

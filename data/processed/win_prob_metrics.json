@@ -1,0 +1,30 @@
+{
+  "best_model": "LogisticRegression",
+  "train_matches": 442,
+  "test_matches": 111,
+  "train_rows": 48294,
+  "test_rows": 12147,
+  "match_overlap_check": 0,
+  "comparison": {
+    "LogisticRegression": {
+      "test": {
+        "roc_auc": 0.8636,
+        "log_loss": 0.465,
+        "brier": 0.1484,
+        "accuracy": 0.7928
+      },
+      "cv_roc_auc": 0.8668,
+      "cv_log_loss": 0.4647
+    },
+    "HistGradientBoosting": {
+      "test": {
+        "roc_auc": 0.8683,
+        "log_loss": 0.4521,
+        "brier": 0.1472,
+        "accuracy": 0.7801
+      },
+      "cv_roc_auc": 0.8457,
+      "cv_log_loss": 0.4978
+    }
+  }
+}

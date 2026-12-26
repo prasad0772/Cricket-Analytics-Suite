@@ -1,0 +1,25 @@
+{
+  "bat_phase_rows": 525,
+  "bowl_phase_rows": 575,
+  "partnerships_saved": 100,
+  "fielding_rows": 50,
+  "venues_analyzed": 29,
+  "seasons_analyzed": 9,
+  "gmm_batters": 148,
+  "gmm_bowlers": 197,
+  "dream_xi_players": [
+    "YK Pathan",
+    "A Mishra",
+    "BJ Hodge",
+    "DPMD Jayawardene",
+    "MK Pandey",
+    "Mandeep Singh",
+    "SL Malinga",
+    "PP Ojha",
+    "A Nehra",
+    "UT Yadav",
+    "AC Gilchrist"
+  ],
+  "dream_xi_credits_used": 105.0,
+  "dream_xi_overseas": 4
+}

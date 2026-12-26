@@ -1,0 +1,102 @@
+{
+  "total_datasets": 8,
+  "passed_datasets": 8,
+  "all_passed": true,
+  "total_warnings": 10,
+  "checks": [
+    {
+      "dataset": "T20I_Data_with_features",
+      "path": "Data_with_features.csv",
+      "exists": true,
+      "passed": true,
+      "rows": 119582,
+      "columns": 16,
+      "errors": [],
+      "warnings": [
+        "corrupt_over_gt_19: 3",
+        "extra_deliveries_ball_gt_6: 4145",
+        "non_first_innings_rows: 57021"
+      ]
+    },
+    {
+      "dataset": "IPL_Ball_by_Ball",
+      "path": "Ball_by_Ball.csv",
+      "exists": true,
+      "passed": true,
+      "rows": 136590,
+      "columns": 16,
+      "errors": [],
+      "warnings": [
+        "super_over_deliveries: 68",
+        "non_numeric_batsman_scored: 26"
+      ]
+    },
+    {
+      "dataset": "IPL_Match",
+      "path": "Match.csv",
+      "exists": true,
+      "passed": true,
+      "rows": 577,
+      "columns": 19,
+      "errors": [],
+      "warnings": [
+        "super_over_matches: 6",
+        "dwl_matches: 15",
+        "no_result_matches: 3"
+      ]
+    },
+    {
+      "dataset": "IPL_Player",
+      "path": "Player.csv",
+      "exists": true,
+      "passed": true,
+      "rows": 523,
+      "columns": 8,
+      "errors": [],
+      "warnings": [
+        "umpire_rows: 52",
+        "unnamed_trailing_cols: 1"
+      ]
+    },
+    {
+      "dataset": "IPL_Player_Match",
+      "path": "Player_Match.csv",
+      "exists": true,
+      "passed": true,
+      "rows": 12694,
+      "columns": 5,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "dataset": "IPL_Team",
+      "path": "Team.csv",
+      "exists": true,
+      "passed": true,
+      "rows": 13,
+      "columns": 3,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "dataset": "IPL_Season",
+      "path": "Season.csv",
+      "exists": true,
+      "passed": true,
+      "rows": 9,
+      "columns": 5,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "dataset": "ODI_Cricket",
+      "path": "Cricket.csv",
+      "exists": true,
+      "passed": true,
+      "rows": 79,
+      "columns": 13,
+      "errors": [],
+      "warnings": []
+    }
+  ]
+}

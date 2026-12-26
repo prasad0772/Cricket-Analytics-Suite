@@ -1,0 +1,125 @@
+{
+  "matches_analyzed": 577,
+  "deliveries_analyzed": 136522,
+  "min_batter_balls": 150,
+  "min_bowler_overs": 20,
+  "batsmen_count": 148,
+  "bowlers_count": 197,
+  "all_rounders_count": 65,
+  "batsmen_features": [
+    "Runs",
+    "Strike_Rate",
+    "Runs_Per_Innings",
+    "Boundary_Pct"
+  ],
+  "bowlers_features": [
+    "Overs",
+    "Econ_Rate",
+    "Wickets",
+    "Dot_Ball_Pct"
+  ],
+  "batsmen_k": 4,
+  "batsmen_silhouette": 0.3166,
+  "batsmen_k_sweep": [
+    {
+      "k": 2,
+      "inertia": 356.188,
+      "silhouette": 0.3461,
+      "calinski_harabasz": 96.66
+    },
+    {
+      "k": 3,
+      "inertia": 263.127,
+      "silhouette": 0.3075,
+      "calinski_harabasz": 90.62
+    },
+    {
+      "k": 4,
+      "inertia": 208.529,
+      "silhouette": 0.3166,
+      "calinski_harabasz": 88.27
+    },
+    {
+      "k": 5,
+      "inertia": 178.9,
+      "silhouette": 0.2948,
+      "calinski_harabasz": 82.55
+    },
+    {
+      "k": 6,
+      "inertia": 157.235,
+      "silhouette": 0.2772,
+      "calinski_harabasz": 78.53
+    },
+    {
+      "k": 7,
+      "inertia": 140.342,
+      "silhouette": 0.2779,
+      "calinski_harabasz": 75.63
+    },
+    {
+      "k": 8,
+      "inertia": 124.341,
+      "silhouette": 0.2712,
+      "calinski_harabasz": 75.22
+    }
+  ],
+  "batsmen_cluster_counts": {
+    "Developing / Support Batters": 40,
+    "Elite Volume Scorers": 26,
+    "Consistent Anchors": 68,
+    "Aggressive Power Hitters": 14
+  },
+  "bowlers_k": 4,
+  "bowlers_silhouette": 0.293,
+  "bowlers_k_sweep": [
+    {
+      "k": 2,
+      "inertia": 472.762,
+      "silhouette": 0.4362,
+      "calinski_harabasz": 130.03
+    },
+    {
+      "k": 3,
+      "inertia": 303.421,
+      "silhouette": 0.3543,
+      "calinski_harabasz": 154.91
+    },
+    {
+      "k": 4,
+      "inertia": 253.835,
+      "silhouette": 0.293,
+      "calinski_harabasz": 135.38
+    },
+    {
+      "k": 5,
+      "inertia": 221.369,
+      "silhouette": 0.2774,
+      "calinski_harabasz": 122.86
+    },
+    {
+      "k": 6,
+      "inertia": 191.427,
+      "silhouette": 0.304,
+      "calinski_harabasz": 119.05
+    },
+    {
+      "k": 7,
+      "inertia": 168.322,
+      "silhouette": 0.3068,
+      "calinski_harabasz": 116.58
+    },
+    {
+      "k": 8,
+      "inertia": 150.304,
+      "silhouette": 0.2914,
+      "calinski_harabasz": 114.55
+    }
+  ],
+  "bowlers_cluster_counts": {
+    "Economical Restrictors": 47,
+    "High-Variance / Death Options": 60,
+    "Workhorse Wicket-Takers": 33,
+    "Balanced Support Bowlers": 57
+  }
+}

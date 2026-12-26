@@ -1,0 +1,149 @@
+Player_Id,Player_Name,Country,archetype,prob_Developing / Support Batters,prob_Consistent Anchors,prob_Consistent Anchors (2),prob_Elite Volume Scorers,Top_Confidence_Pct
+8,V Kohli,India,Elite Volume Scorers,0.0,0.0,0.0,100.0,100.0
+21,SK Raina,India,Elite Volume Scorers,0.0,0.0,0.0,100.0,100.0
+57,RG Sharma,India,Elite Volume Scorers,0.0,0.0,0.0,100.0,100.0
+40,G Gambhir,India,Elite Volume Scorers,0.0,0.0,0.0,100.0,100.0
+162,CH Gayle,West Indies,Elite Volume Scorers,0.0,0.0,0.0,100.0,100.0
+46,RV Uthappa,India,Elite Volume Scorers,0.0,0.0,0.0,100.0,100.0
+187,DA Warner,Australia,Elite Volume Scorers,0.0,0.0,0.0,100.0,100.0
+20,MS Dhoni,India,Elite Volume Scorers,0.0,0.0,0.0,100.0,100.0
+110,AB de Villiers,South Africa,Elite Volume Scorers,0.0,0.0,0.0,100.0,100.0
+42,S Dhawan,India,Elite Volume Scorers,0.0,0.0,0.6,99.4,99.4
+31,YK Pathan,India,Elite Volume Scorers,0.0,0.0,0.0,100.0,100.0
+41,V Sehwag,India,Aggressive Power Hitters,0.0,0.0,0.0,100.0,100.0
+85,AM Rahane,India,Elite Volume Scorers,0.0,0.0,17.1,82.9,82.9
+32,SR Watson,Australia,Elite Volume Scorers,0.0,0.0,0.0,100.0,100.0
+88,KD Karthik,India,Elite Volume Scorers,0.0,0.0,4.6,95.4,95.4
+185,M Vijay,India,Elite Volume Scorers,0.0,0.0,7.2,92.8,92.8
+2,BB McCullum,New Zealand,Elite Volume Scorers,0.0,0.0,0.7,99.3,99.3
+9,JH Kallis,South Africa,Elite Volume Scorers,0.0,0.0,2.3,97.7,97.7
+27,Yuvraj Singh,India,Elite Volume Scorers,0.0,0.0,1.6,98.4,98.4
+133,SR Tendulkar,India,Elite Volume Scorers,0.0,0.0,24.2,75.8,75.8
+208,AT Rayudu,India,Elite Volume Scorers,0.0,0.0,15.4,84.6,84.6
+100,SE Marsh,Australia,Elite Volume Scorers,0.0,0.0,99.8,0.2,99.8
+6,R Dravid,India,Elite Volume Scorers,0.0,0.0,16.8,83.2,83.2
+147,DR Smith,West Indies,Elite Volume Scorers,0.0,0.0,0.2,99.8,99.8
+53,AC Gilchrist,Australia,Aggressive Power Hitters,0.0,0.0,0.0,100.0,100.0
+154,JP Duminy,South Africa,Elite Volume Scorers,0.0,0.0,100.0,0.0,100.0
+19,MEK Hussey,Australia,Elite Volume Scorers,0.0,0.0,100.0,0.0,100.0
+221,KA Pollard,West Indies,Aggressive Power Hitters,0.0,0.0,0.0,100.0,100.0
+17,PA Patel,India,Consistent Anchors,0.0,0.0,80.1,19.9,80.1
+96,MK Pandey,India,Consistent Anchors,0.0,0.0,74.7,25.3,74.7
+64,DPMD Jayawardene,Sri Lanka,Consistent Anchors,0.0,0.0,55.0,45.0,55.0
+26,KC Sangakkara,Sri Lanka,Consistent Anchors,0.0,0.0,73.7,26.3,73.7
+35,RA Jadeja,India,Consistent Anchors,0.0,0.2,97.8,2.0,97.8
+320,DA Miller,South Africa,Aggressive Power Hitters,0.0,99.7,0.3,0.0,99.7
+183,NV Ojha,India,Consistent Anchors,0.0,0.0,92.2,7.8,92.2
+23,S Badrinath,India,Consistent Anchors,0.0,0.0,87.1,12.9,87.1
+104,BJ Hodge,Australia,Consistent Anchors,0.0,0.7,98.6,0.6,98.6
+1,SC Ganguly,India,Consistent Anchors,0.0,0.0,1.0,99.0,99.0
+87,MK Tiwary,India,Consistent Anchors,0.0,0.8,90.3,8.9,90.3
+62,WP Saha,India,Consistent Anchors,0.0,23.7,73.9,2.4,73.9
+4,DJ Hussey,Australia,Consistent Anchors,0.0,2.2,97.5,0.3,97.5
+254,AJ Finch,Australia,Consistent Anchors,0.0,0.1,49.5,50.3,50.3
+303,F du Plessis,South Africa,Consistent Anchors,0.0,15.5,84.5,0.0,84.5
+71,DJ Bravo,West Indies,Consistent Anchors,0.0,2.8,95.7,1.5,95.7
+306,SPD Smith,India,Consistent Anchors,0.0,54.0,46.0,0.0,54.0
+79,SS Tiwary,India,Consistent Anchors,0.0,7.0,92.9,0.1,92.9
+135,TM Dilshan,Sri Lanka,Consistent Anchors,0.0,0.1,8.4,91.5,91.5
+29,IK Pathan,India,Developing / Support Batters,0.0,4.6,95.2,0.2,95.2
+18,ML Hayden,Australia,Aggressive Power Hitters,0.0,99.9,0.1,0.0,99.9
+351,SV Samson,India,Consistent Anchors,0.0,9.6,90.3,0.1,90.3
+52,LRPL Taylor,New Zealand,Consistent Anchors,0.0,5.3,94.7,0.0,94.7
+158,KP Pietersen,South Africa,Consistent Anchors,0.0,82.7,17.3,0.0,82.7
+54,Y Venugopal Rao,India,Consistent Anchors,0.0,8.7,90.7,0.7,90.7
+109,JA Morkel,South Africa,Consistent Anchors,0.0,99.8,0.1,0.1,99.8
+56,A Symonds,Australia,Consistent Anchors,0.0,8.7,91.3,0.0,91.3
+10,CL White,Australia,Consistent Anchors,0.0,7.9,92.0,0.0,92.0
+383,LMP Simmons,West Indies,Elite Volume Scorers,0.0,100.0,0.0,0.0,100.0
+236,Mandeep Singh,India,Consistent Anchors,0.0,35.2,44.7,20.0,44.7
+305,GJ Maxwell,Australia,Aggressive Power Hitters,0.0,100.0,0.0,0.0,100.0
+97,HH Gibbs,South Africa,Consistent Anchors,0.0,87.2,2.7,10.1,87.2
+339,KK Nair,India,Consistent Anchors,0.0,62.7,36.8,0.5,62.7
+214,MS Bisla,India,Consistent Anchors,0.0,27.4,1.6,71.0,71.0
+216,EJG Morgan,England,Consistent Anchors,0.0,13.4,85.7,0.8,85.7
+260,MA Agarwal,India,Consistent Anchors,0.0,72.0,13.1,14.9,72.0
+50,Harbhajan Singh,India,Aggressive Power Hitters,0.0,100.0,0.0,0.0,100.0
+44,ST Jayasuriya,Sri Lanka,Aggressive Power Hitters,0.0,99.0,0.0,1.0,99.0
+74,GC Smith,South Africa,Consistent Anchors,0.0,93.1,0.2,6.7,93.1
+345,M Vohra,India,Consistent Anchors,0.0,75.4,23.6,1.0,75.4
+355,Q de Kock,South Africa,Aggressive Power Hitters,0.0,99.7,0.0,0.3,99.7
+354,KL Rahul,India,Consistent Anchors,0.0,0.5,99.5,0.0,99.5
+191,AD Mathews,Sri Lanka,Consistent Anchors,0.0,0.0,100.0,0.0,100.0
+163,MC Henriques,Australia,Consistent Anchors,0.0,1.2,98.6,0.1,98.6
+255,STR Binny,India,Consistent Anchors,0.3,1.3,98.4,0.1,98.4
+178,TL Suman,India,Consistent Anchors,0.1,4.7,94.4,0.8,94.4
+48,AM Nayar,India,Developing / Support Batters,0.1,1.1,98.7,0.1,98.7
+197,GJ Bailey,Australia,Consistent Anchors,0.1,0.8,99.0,0.1,99.0
+237,KM Jadhav,India,Consistent Anchors,9.2,0.1,90.7,0.0,90.7
+157,JD Ryder,New Zealand,Consistent Anchors,3.6,91.8,0.3,4.3,91.8
+334,AD Russell,West Indies,Aggressive Power Hitters,99.9,0.1,0.0,0.0,99.9
+161,RS Bopara,England,Consistent Anchors,2.2,0.0,97.8,0.0,97.8
+171,M Manhas,India,Developing / Support Batters,78.0,0.1,21.6,0.3,78.0
+67,PP Chawla,India,Developing / Support Batters,12.6,9.2,78.2,0.0,78.2
+204,OA Shah,England,Consistent Anchors,4.8,0.0,95.2,0.0,95.2
+308,SA Yadav,India,Consistent Anchors,97.1,0.4,2.4,0.1,97.1
+167,PC Valthaty,India,Consistent Anchors,8.7,83.3,0.0,8.0,83.3
+276,Shakib Al Hasan,Bangladesh,Consistent Anchors,70.1,0.0,29.8,0.0,70.1
+310,JP Faulkner,Australia,Consistent Anchors,100.0,0.0,0.0,0.0,100.0
+393,SS Iyer,India,Consistent Anchors,78.6,15.7,4.4,1.3,78.6
+101,SA Asnodkar,India,Consistent Anchors,39.1,57.4,0.0,3.5,57.4
+280,NLTC Perera,Sri Lanka,Consistent Anchors,99.3,0.0,0.7,0.0,99.3
+25,JR Hopes,Australia,Aggressive Power Hitters,98.4,1.4,0.0,0.1,98.4
+192,J Botha,South Africa,Developing / Support Batters,90.1,0.0,9.9,0.0,90.1
+266,AL Menaria,India,Developing / Support Batters,95.9,0.0,4.1,0.0,95.9
+63,LR Shukla,India,Developing / Support Batters,92.6,0.1,7.2,0.1,92.6
+11,MV Boucher,South Africa,Consistent Anchors,77.8,0.0,22.2,0.0,77.8
+203,CA Pujara,India,Developing / Support Batters,93.2,3.7,0.0,3.1,93.2
+321,Azhar Mahmood,Pakistan,Consistent Anchors,97.9,0.1,1.8,0.1,97.9
+372,CJ Anderson,New Zealand,Aggressive Power Hitters,99.7,0.1,0.2,0.0,99.7
+374,AR Patel,India,Developing / Support Batters,80.8,0.0,19.2,0.0,80.8
+112,DB Ravi Teja,India,Developing / Support Batters,89.3,0.0,10.7,0.0,89.3
+65,S Sohal,India,Consistent Anchors,97.9,1.2,0.3,0.6,97.9
+329,Gurkeerat Singh,India,Consistent Anchors,97.7,0.1,2.2,0.1,97.7
+258,DT Christian,Australia,Developing / Support Batters,93.0,0.0,7.0,0.0,93.0
+14,P Kumar,India,Developing / Support Batters,97.2,0.1,2.7,0.0,97.2
+89,R Bhatia,India,Developing / Support Batters,88.6,0.0,11.4,0.0,88.6
+284,RN ten Doeschate,Netherlands,Consistent Anchors,100.0,0.0,0.0,0.0,100.0
+275,JEC Franklin,New Zealand,Developing / Support Batters,99.9,0.0,0.0,0.0,99.9
+207,AP Tare,India,Consistent Anchors,78.7,21.0,0.0,0.3,78.7
+95,DB Das,India,Developing / Support Batters,98.4,0.0,1.5,0.1,98.4
+81,R Vinay Kumar,India,Developing / Support Batters,98.7,0.0,1.3,0.0,98.7
+139,LA Pomersbach,Australia,Consistent Anchors,93.2,0.0,6.8,0.0,93.2
+262,UBT Chand,India,Developing / Support Batters,99.2,0.5,0.0,0.3,99.2
+394,DJ Hooda,India,Consistent Anchors,99.7,0.0,0.3,0.0,99.7
+362,DJG Sammy,West Indies,Consistent Anchors,84.9,0.0,15.1,0.0,84.9
+136,A Mishra,India,Developing / Support Batters,100.0,0.0,0.0,0.0,100.0
+199,Y Nagar,India,Developing / Support Batters,99.4,0.0,0.6,0.0,99.4
+350,CH Morris,South Africa,Aggressive Power Hitters,100.0,0.0,0.0,0.0,100.0
+55,VVS Laxman,India,Developing / Support Batters,99.5,0.3,0.0,0.2,99.5
+325,A Ashish Reddy,India,Consistent Anchors,100.0,0.0,0.0,0.0,100.0
+340,GH Vihari,India,Developing / Support Batters,100.0,0.0,0.0,0.0,100.0
+93,B Chipli,India,Developing / Support Batters,99.4,0.0,0.6,0.1,99.4
+224,MJ Lumb,England,Aggressive Power Hitters,0.2,99.7,0.0,0.1,99.7
+209,R Sathish,India,Developing / Support Batters,93.0,0.0,7.0,0.0,93.0
+166,KV Sharma,India,Developing / Support Batters,97.7,0.0,2.3,0.0,97.7
+33,M Kaif,India,Developing / Support Batters,100.0,0.0,0.0,0.0,100.0
+407,JC Buttler,England,Consistent Anchors,100.0,0.0,0.0,0.0,100.0
+132,SP Goswami,India,Developing / Support Batters,99.9,0.0,0.0,0.1,99.9
+28,SM Katich,Australia,Consistent Anchors,98.9,0.0,0.8,0.2,98.9
+231,MD Mishra,India,Developing / Support Batters,99.3,0.1,0.4,0.2,99.3
+201,R Ashwin,India,Developing / Support Batters,100.0,0.0,0.0,0.0,100.0
+253,MR Marsh,Australia,Developing / Support Batters,92.6,0.0,7.4,0.0,92.6
+24,K Goel,India,Developing / Support Batters,99.9,0.0,0.0,0.1,99.9
+211,AA Jhunjhunwala,India,Developing / Support Batters,100.0,0.0,0.0,0.0,100.0
+322,P Negi,India,Consistent Anchors,95.7,0.0,4.3,0.0,95.7
+241,PD Collingwood,England,Consistent Anchors,0.0,0.0,100.0,0.0,100.0
+420,RR Pant,India,Consistent Anchors,85.4,0.0,14.6,0.0,85.4
+38,SK Warne,Australia,Developing / Support Batters,100.0,0.0,0.0,0.0,100.0
+107,SP Fleming,New Zealand,Consistent Anchors,82.7,10.9,0.0,6.4,82.7
+169,AS Raut,India,Developing / Support Batters,89.7,0.0,10.3,0.0,89.7
+103,Salman Butt,Pakistan,Consistent Anchors,4.9,94.2,0.0,0.9,94.2
+114,YV Takawale,India,Consistent Anchors,88.8,6.3,0.0,4.9,88.8
+229,FY Fazal,India,Developing / Support Batters,99.5,0.0,0.0,0.4,99.5
+82,AB Agarkar,India,Developing / Support Batters,89.9,0.0,10.1,0.0,89.9
+360,CM Gautam,India,Developing / Support Batters,99.3,0.1,0.4,0.3,99.3
+94,DW Steyn,South Africa,Developing / Support Batters,99.7,0.0,0.3,0.0,99.7
+331,PA Reddy,India,Developing / Support Batters,99.9,0.0,0.0,0.1,99.9
+210,R McLaren,South Africa,Developing / Support Batters,100.0,0.0,0.0,0.0,100.0
+299,B Kumar,India,Developing / Support Batters,100.0,0.0,0.0,0.0,100.0

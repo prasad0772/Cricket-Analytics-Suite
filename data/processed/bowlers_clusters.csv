@@ -1,0 +1,198 @@
+Player_Id,Runs_Conceded,Legal_Balls,Innings,Wickets,Dot_Balls,Overs,Econ_Rate,Bowling_Avg,Bowling_SR,Dot_Ball_Pct,Player_Name,Bowling_Skill,DOB,Country,cluster,archetype
+194,2529,2305,98,120,1046,384.17,6.58,21.08,19.21,45.38,SL Malinga,Right-arm fast,28-Aug-83,Sri Lanka,2,Workhorse Wicket-Takers
+50,3102,2684,123,107,1021,447.33,6.93,28.99,25.08,38.04,Harbhajan Singh,Right-arm offbreak,3-Jul-80,India,2,Workhorse Wicket-Takers
+67,3076,2447,122,101,903,407.83,7.54,30.46,24.23,36.9,PP Chawla,Legbreak,24-Dec-88,India,2,Workhorse Wicket-Takers
+136,2904,2413,112,100,910,402.17,7.22,29.04,24.13,37.71,A Mishra,Legbreak,24-Nov-82,India,2,Workhorse Wicket-Takers
+71,2727,2043,103,98,737,340.5,8.01,27.83,20.85,36.07,DJ Bravo,Right-arm medium-fast,7-Oct-83,West Indies,2,Workhorse Wicket-Takers
+73,2289,1786,82,81,783,297.67,7.69,28.26,22.05,43.84,A Nehra,Left-arm medium-fast,29-Apr-79,India,2,Workhorse Wicket-Takers
+201,2487,2298,108,79,939,383.0,6.49,31.48,29.09,40.86,R Ashwin,Right-arm offbreak,17-Sep-86,India,2,Workhorse Wicket-Takers
+131,2316,1908,90,76,716,318.0,7.28,30.47,25.11,37.53,PP Ojha,Slow left-arm orthodox,5-Sep-86,India,2,Workhorse Wicket-Takers
+15,2458,1969,88,75,860,328.17,7.49,32.77,26.25,43.68,Z Khan,Left-arm fast-medium,7-Oct-78,India,2,Workhorse Wicket-Takers
+61,2313,1793,82,74,805,298.83,7.74,31.26,24.23,44.9,RP Singh,Left-arm fast-medium,6-Dec-85,India,2,Workhorse Wicket-Takers
+32,2176,1705,86,73,751,284.17,7.66,29.81,23.36,44.05,SR Watson,Right-arm fast-medium,17-Jun-81,Australia,2,Workhorse Wicket-Takers
+109,2340,1741,87,71,701,290.17,8.06,32.96,24.52,40.26,JA Morkel,Right-arm medium-fast,10-Jun-81,South Africa,2,Workhorse Wicket-Takers
+81,2854,2092,101,71,798,348.67,8.19,40.2,29.46,38.15,R Vinay Kumar,Right-arm medium,12-Feb-84,India,2,Workhorse Wicket-Takers
+29,2608,2038,100,69,890,339.67,7.68,37.8,29.54,43.67,IK Pathan,Left-arm medium-fast,27-Oct-84,India,2,Workhorse Wicket-Takers
+299,1948,1678,76,69,771,279.67,6.97,28.23,24.32,45.95,B Kumar,Right-arm medium,5-Feb-90,India,2,Workhorse Wicket-Takers
+14,3070,2450,113,68,1130,408.33,7.52,45.15,36.03,46.12,P Kumar,Right-arm medium,2-Oct-86,India,2,Workhorse Wicket-Takers
+80,1699,1307,66,67,591,217.83,7.8,25.36,19.51,45.22,DS Kulkarni,Right-arm medium,10-Dec-88,India,2,Workhorse Wicket-Takers
+364,1664,1262,61,67,509,210.33,7.91,24.84,18.84,40.33,MM Sharma,Right-arm medium,18-Sep-88,India,2,Workhorse Wicket-Takers
+94,2288,2071,90,66,1032,345.17,6.63,34.67,31.38,49.83,DW Steyn,Right-arm fast,27-Jun-83,South Africa,2,Workhorse Wicket-Takers
+151,2012,1526,73,61,596,254.33,7.91,32.98,25.02,39.06,L Balaji,Right-arm medium-fast,27-Sep-81,India,2,Workhorse Wicket-Takers
+35,2143,1703,100,59,590,283.83,7.55,36.32,28.86,34.64,RA Jadeja,Slow left-arm orthodox,6-Dec-88,India,2,Workhorse Wicket-Takers
+38,1447,1194,54,57,442,199.0,7.27,25.39,20.95,37.02,SK Warne,Legbreak googly,13-Sep-69,Australia,2,Workhorse Wicket-Takers
+382,1236,930,42,56,323,155.0,7.97,22.07,16.61,34.73,YS Chahal,Legbreak googly,23-Jul-90,India,3,Balanced Support Bowlers
+126,1626,1321,61,55,608,220.17,7.39,29.56,24.02,46.03,MM Patel,Right-arm medium-fast,12-Jul-83,India,2,Workhorse Wicket-Takers
+367,1189,937,43,54,439,156.17,7.61,22.02,17.35,46.85,Sandeep Sharma,Right-arm medium,18-May-93,India,2,Workhorse Wicket-Takers
+106,1936,1473,72,54,639,245.5,7.89,35.85,27.28,43.38,AB Dinda,Right-arm medium-fast,25-Mar-84,India,2,Workhorse Wicket-Takers
+89,1956,1601,88,52,464,266.83,7.33,37.62,30.79,28.98,R Bhatia,Right-arm medium-fast,22-Oct-79,India,2,Workhorse Wicket-Takers
+190,2070,1644,70,50,751,274.0,7.55,41.4,32.88,45.68,M Morkel,Right-arm fast,6-Oct-84,South Africa,2,Workhorse Wicket-Takers
+315,1612,1574,66,50,714,262.33,6.14,32.24,31.48,45.36,SP Narine,Right-arm offbreak,26-May-88,West Indies,2,Workhorse Wicket-Takers
+84,2043,1530,70,50,718,255.0,8.01,40.86,30.6,46.93,I Sharma,Right-arm fast-medium,2-Sep-88,India,2,Workhorse Wicket-Takers
+232,2272,1667,79,48,662,277.83,8.18,47.33,34.73,39.71,UT Yadav,Right-arm fast-medium,25-Oct-87,India,2,Workhorse Wicket-Takers
+121,1689,1531,66,47,648,255.17,6.62,35.94,32.57,42.33,M Muralitharan,Right-arm offbreak,17-Apr-72,Sri Lanka,2,Workhorse Wicket-Takers
+39,1879,1521,75,46,540,253.5,7.41,40.85,33.07,35.5,SK Trivedi,Right-arm medium,4-Sep-82,India,2,Workhorse Wicket-Takers
+124,1058,965,42,45,397,160.83,6.58,23.51,21.44,41.14,A Kumble,Legbreak googly,17-Oct-70,India,3,Balanced Support Bowlers
+357,1337,994,43,45,459,165.67,8.07,29.71,22.09,46.18,MG Johnson,Left-arm fast,2-Nov-81,Australia,0,Economical Restrictors
+9,2275,1760,89,44,656,293.33,7.76,51.7,40.0,37.27,JH Kallis,Right-arm fast-medium,16-Oct-75,South Africa,2,Workhorse Wicket-Takers
+374,1185,963,45,43,357,160.5,7.38,27.56,22.4,37.07,AR Patel,Slow left-arm orthodox,20-Jan-94,India,3,Balanced Support Bowlers
+310,1516,1073,52,42,400,178.83,8.48,36.1,25.55,37.28,JP Faulkner,Left-arm fast-medium,29-Apr-90,Australia,3,Balanced Support Bowlers
+270,764,577,28,40,241,96.17,7.94,19.1,14.42,41.77,S Aravind,Left-arm medium-fast,8-Apr-84,India,3,Balanced Support Bowlers
+186,1393,1057,55,38,353,176.17,7.91,36.66,27.82,33.4,SB Jakati,Slow left-arm orthodox,27-Nov-80,India,3,Balanced Support Bowlers
+221,1711,1217,80,37,371,202.83,8.44,46.24,32.89,30.48,KA Pollard,Right-arm medium-fast,12-May-87,West Indies,3,Balanced Support Bowlers
+77,1189,884,44,36,418,147.33,8.07,33.03,24.56,47.29,S Sreesanth,Right-arm fast-medium,6-Feb-83,India,0,Economical Restrictors
+31,1343,1110,76,36,413,185.0,7.26,37.31,30.83,37.21,YK Pathan,Right-arm offbreak,17-Nov-82,India,3,Balanced Support Bowlers
+188,1044,835,37,36,393,139.17,7.5,29.0,23.19,47.07,RJ Harris,Right-arm fast,11-Oct-79,Australia,0,Economical Restrictors
+403,822,602,26,35,262,100.33,8.19,23.49,17.2,43.52,MJ McClenaghan,Left-arm fast-medium,11-Jun-86,New Zealand,0,Economical Restrictors
+140,1050,892,46,34,342,148.67,7.06,30.88,26.24,38.34,Iqbal Abdulla,Slow left-arm orthodox,2-Dec-89,India,3,Balanced Support Bowlers
+378,693,580,26,34,256,96.67,7.17,20.38,17.06,44.14,MA Starc,Left-arm fast,30-Jan-90,Australia,0,Economical Restrictors
+163,994,748,43,33,259,124.67,7.97,30.12,22.67,34.63,MC Henriques,Right-arm fast-medium,1-Feb-87,Australia,3,Balanced Support Bowlers
+166,1109,850,46,32,307,141.67,7.83,34.66,26.56,36.12,KV Sharma,Legbreak googly,23-Oct-87,India,3,Balanced Support Bowlers
+350,1019,817,39,32,353,136.17,7.48,31.84,25.53,43.21,CH Morris,Right-arm fast-medium,30-Apr-87,South Africa,0,Economical Restrictors
+276,1065,908,41,31,351,151.33,7.04,34.35,29.29,38.66,Shakib Al Hasan,Slow left-arm orthodox,24-Mar-87,Bangladesh,3,Balanced Support Bowlers
+334,892,635,34,30,247,105.83,8.43,29.73,21.17,38.9,AD Russell,Right-arm fast,29-Apr-88,West Indies,3,Balanced Support Bowlers
+248,689,580,27,30,274,96.67,7.13,22.97,19.33,47.24,DE Bollinger,Left-arm fast-medium,24-Jul-81,Australia,0,Economical Restrictors
+27,1031,846,69,30,267,141.0,7.31,34.37,28.2,31.56,Yuvraj Singh,Slow left-arm orthodox,12-Dec-81,India,3,Balanced Support Bowlers
+120,1246,885,43,30,371,147.5,8.45,41.53,29.5,41.92,MS Gony,Right-arm medium,4-Jan-84,India,3,Balanced Support Bowlers
+386,623,434,20,29,134,72.33,8.61,21.48,14.97,30.88,Imran Tahir,Legbreak googly,27-Mar-79,India,1,High-Variance / Death Options
+116,962,684,33,29,268,114.0,8.44,33.17,23.59,39.18,PJ Sangwan,Left-arm medium,5-Nov-90,India,3,Balanced Support Bowlers
+370,853,660,33,28,215,110.0,7.75,30.46,23.57,32.58,PV Tambe,Legbreak,8-Oct-71,India,3,Balanced Support Bowlers
+346,983,708,34,27,247,118.0,8.33,36.41,26.22,34.89,JD Unadkat,Left-arm medium,18-Oct-91,India,3,Balanced Support Bowlers
+90,520,420,20,27,177,70.0,7.43,19.26,15.56,42.14,MF Maharoof,Right-arm fast-medium,7-Sep-84,India,0,Economical Restrictors
+82,1144,789,42,26,280,131.5,8.7,44.0,30.35,35.49,AB Agarkar,Right-arm fast,4-Dec-77,India,1,High-Variance / Death Options
+83,1369,1161,55,25,416,193.5,7.07,54.76,46.44,35.83,M Kartik,Slow left-arm orthodox,11-Sep-76,India,3,Balanced Support Bowlers
+235,1084,930,44,24,346,155.0,6.99,45.17,38.75,37.2,R Sharma,Right-arm offbreak,30-Apr-87,India,3,Balanced Support Bowlers
+223,782,649,29,24,308,108.17,7.23,32.58,27.04,47.46,DP Nannes,Left-arm fast,16-May-76,Australia,0,Economical Restrictors
+296,1049,730,34,23,310,121.67,8.62,45.61,31.74,42.47,VR Aaron,Right-arm fast,29-Oct-89,India,3,Balanced Support Bowlers
+175,876,779,34,23,286,129.83,6.75,38.09,33.87,36.71,DL Vettori,Slow left-arm orthodox,27-Jan-79,New Zealand,3,Balanced Support Bowlers
+375,958,684,31,23,256,114.0,8.4,41.65,29.74,37.43,JJ Bumrah,Right-arm medium,6-Dec-93,India,3,Balanced Support Bowlers
+280,1012,702,36,23,242,117.0,8.65,44.0,30.52,34.47,NLTC Perera,Right-arm medium-fast,3-Apr-89,Sri Lanka,1,High-Variance / Death Options
+21,1009,831,62,22,279,138.5,7.29,45.86,37.77,33.57,SK Raina,Right-arm offbreak,27-Nov-86,India,3,Balanced Support Bowlers
+102,266,247,11,22,130,41.17,6.46,12.09,11.23,52.63,Sohail Tanvir,Left-arm medium-fast,12-Dec-84,Pakistan,0,Economical Restrictors
+147,660,463,37,22,160,77.17,8.55,30.0,21.05,34.56,DR Smith,Right-arm medium,12-Apr-83,West Indies,1,High-Variance / Death Options
+154,792,666,47,22,242,111.0,7.14,36.0,30.27,36.34,JP Duminy,Right-arm offbreak,14-Apr-84,South Africa,3,Balanced Support Bowlers
+311,925,662,33,22,253,110.33,8.38,42.05,30.09,38.22,HV Patel,Right-arm medium,23-Nov-90,India,3,Balanced Support Bowlers
+371,491,393,17,21,187,65.5,7.5,23.38,18.71,47.58,NM Coulter-Nile,Right-arm fast,11-Oct-87,Australia,0,Economical Restrictors
+267,697,576,26,21,259,96.0,7.26,33.19,27.43,44.97,WD Parnell,Left-arm medium-fast,30-Jul-89,South Africa,0,Economical Restrictors
+177,498,443,21,20,159,73.83,6.74,24.9,22.15,35.89,RE van der Merwe,Slow left-arm orthodox,31-Dec-84,South Africa,3,Balanced Support Bowlers
+56,674,527,30,20,206,87.83,7.67,33.7,26.35,39.09,A Symonds,Right-arm offbreak,9-Jun-75,Australia,3,Balanced Support Bowlers
+191,1020,763,42,19,235,127.17,8.02,53.68,40.16,30.8,AD Mathews,Right-arm fast-medium,2-Jun-87,Sri Lanka,3,Balanced Support Bowlers
+377,818,600,26,19,247,100.0,8.18,43.05,31.58,41.17,TG Southee,Right-arm medium-fast,11-Dec-88,New Zealand,3,Balanced Support Bowlers
+256,723,557,28,19,219,92.83,7.79,38.05,29.32,39.32,Harmeet Singh,Slow left-arm orthodox,7-Sep-92,India,3,Balanced Support Bowlers
+162,722,551,37,18,198,91.83,7.86,40.11,30.61,35.93,CH Gayle,Right-arm offbreak,21-Sep-79,West Indies,3,Balanced Support Bowlers
+359,591,462,24,18,223,77.0,7.68,32.83,25.67,48.27,IC Pandey,Right-arm medium,15-Aug-89,India,0,Economical Restrictors
+196,609,480,23,18,207,80.0,7.61,33.83,26.67,43.12,A Singh,Right-arm medium-fast,21-Jun-81,India,0,Economical Restrictors
+356,637,491,25,18,162,81.83,7.78,35.39,27.28,32.99,R Dhawan,Right-arm medium-fast,19-Feb-90,India,3,Balanced Support Bowlers
+363,444,317,14,18,130,52.83,8.4,24.67,17.61,41.01,KW Richardson,Right-arm fast-medium,12-Feb-91,Australia,3,Balanced Support Bowlers
+91,494,344,17,18,132,57.33,8.62,27.44,19.11,38.37,VY Mahesh,Right-arm medium-fast,21-Dec-87,India,1,High-Variance / Death Options
+60,355,282,13,18,134,47.0,7.55,19.72,15.67,47.52,WPUJC Vaas,Left-arm fast-medium,27-Jan-74,Sri Lanka,0,Economical Restrictors
+460,421,366,16,17,143,61.0,6.9,24.76,21.53,39.07,Mustafizur Rahman,Left-arm fast-medium,6-Sep-95,Bangladesh,3,Balanced Support Bowlers
+333,1013,761,33,17,322,126.83,7.99,59.59,44.76,42.31,P Awana,Right-arm medium,19-Jul-86,India,0,Economical Restrictors
+149,298,234,10,17,107,39.0,7.64,17.53,13.76,45.73,CRD Fernando,Right-arm fast-medium,19-Jul-79,Sri Lanka,0,Economical Restrictors
+293,1194,1014,46,17,357,169.0,7.07,70.24,59.65,35.21,S Nadeem,Slow left-arm orthodox,12-Aug-89,India,3,Balanced Support Bowlers
+395,555,376,18,17,146,62.67,8.86,32.65,22.12,38.83,Anureet Singh,Right-arm medium,2-Mar-88,India,1,High-Variance / Death Options
+253,409,320,18,16,123,53.33,7.67,25.56,20.0,38.44,MR Marsh,Right-arm medium,20-Oct-91,Australia,3,Balanced Support Bowlers
+104,303,234,20,16,79,39.0,7.77,18.94,14.62,33.76,BJ Hodge,Right-arm offbreak,29-Dec-74,Australia,3,Balanced Support Bowlers
+238,605,499,21,16,247,83.17,7.27,37.81,31.19,49.5,SW Tait,Right-arm fast,22-Feb-83,Australia,0,Economical Restrictors
+401,402,278,14,16,83,46.33,8.68,25.12,17.38,29.86,D Wiese,Right-arm medium-fast,18-May-85,South Africa,1,High-Variance / Death Options
+57,440,332,30,15,94,55.33,7.95,29.33,22.13,28.31,RG Sharma,Right-arm offbreak,30-Apr-87,India,1,High-Variance / Death Options
+66,1087,883,38,15,407,147.17,7.39,72.47,58.87,46.09,B Lee,Right-arm fast,8-Nov-76,Australia,0,Economical Restrictors
+215,307,209,11,15,92,34.83,8.81,20.47,13.93,44.02,YA Abdulla,Left-arm fast-medium,17-Jan-83,India,0,Economical Restrictors
+228,437,330,21,14,111,55.0,7.95,31.21,23.57,33.64,Bipul Sharma,Slow left-arm orthodox,28-Sep-83,India,3,Balanced Support Bowlers
+25,548,360,20,14,119,60.0,9.13,39.14,25.71,33.06,JR Hopes,Right-arm medium,24-Oct-78,Australia,1,High-Variance / Death Options
+429,448,315,15,14,117,52.5,8.53,32.0,22.5,37.14,BB Sran,Left-arm medium,10-Dec-92,India,1,High-Variance / Death Options
+309,743,586,25,14,219,97.67,7.61,53.07,41.86,37.37,KK Cooper,Right-arm medium,16-Feb-89,West Indies,3,Balanced Support Bowlers
+192,791,699,34,14,274,116.5,6.79,56.5,49.93,39.2,J Botha,Right-arm offbreak,2-May-82,South Africa,3,Balanced Support Bowlers
+234,441,282,14,14,106,47.0,9.38,31.5,20.14,37.59,SJ Srivastava,Left-arm fast-medium,22-Sep-81,India,1,High-Variance / Death Options
+316,562,462,21,13,173,77.0,7.3,43.23,35.54,37.45,GB Hogg,Slow left-arm chinaman,6-Feb-71,Australia,3,Balanced Support Bowlers
+242,187,156,7,13,75,26.0,7.19,14.38,12.0,48.08,CK Langeveldt,Right-arm fast-medium,17-Dec-74,England,0,Economical Restrictors
+153,527,426,26,13,174,71.0,7.42,40.54,32.77,40.85,RR Powar,Right-arm offbreak,20-May-78,India,0,Economical Restrictors
+63,447,314,27,13,117,52.33,8.54,34.38,24.15,37.26,LR Shukla,Right-arm medium,6-May-81,India,1,High-Variance / Death Options
+44,390,294,21,13,86,49.0,7.96,30.0,22.62,29.25,ST Jayasuriya,Slow left-arm orthodox,30-Jun-69,Sri Lanka,1,High-Variance / Death Options
+347,691,469,23,13,180,78.17,8.84,53.15,36.08,38.38,Mohammed Shami,Right-arm fast-medium,3-Sep-90,India,1,High-Variance / Death Options
+392,321,204,9,12,66,34.0,9.44,26.75,17.0,32.35,Karanveer Singh,Legbreak googly,8-Nov-87,India,1,High-Variance / Death Options
+246,498,344,17,12,131,57.33,8.69,41.5,28.67,38.08,AN Ahmed,Right-arm medium-fast,5-Nov-88,India,1,High-Variance / Death Options
+105,184,135,6,12,59,22.5,8.18,15.33,11.25,43.7,Umar Gul,Right-arm fast-medium,14-Apr-84,Pakistan,0,Economical Restrictors
+78,542,360,18,12,121,60.0,9.03,45.17,30.0,33.61,VRV Singh,Right-arm medium-fast,17-Sep-84,India,1,High-Variance / Death Options
+137,355,309,13,12,131,51.5,6.89,29.58,25.75,42.39,AD Mascarenhas,Right-arm fast-medium,30-Oct-77,England,0,Economical Restrictors
+255,631,504,53,12,180,84.0,7.51,52.58,42.0,35.71,STR Binny,Right-arm medium,3-Jun-84,India,3,Balanced Support Bowlers
+119,419,256,15,12,73,42.67,9.82,34.92,21.33,28.52,Joginder Sharma,Right-arm fast-medium,23-Oct-83,India,1,High-Variance / Death Options
+118,357,324,14,12,162,54.0,6.61,29.75,27.0,50.0,GD McGrath,Right-arm fast-medium,9-Feb-70,Australia,0,Economical Restrictors
+258,629,481,23,11,194,80.17,7.85,57.18,43.73,40.33,DT Christian,Right-arm fast-medium,4-May-83,Australia,3,Balanced Support Bowlers
+49,301,276,13,11,132,46.0,6.54,27.36,25.09,47.83,SM Pollock,Right-arm fast-medium,16-Jul-73,South Africa,0,Economical Restrictors
+434,258,168,9,11,54,28.0,9.21,23.45,15.27,32.14,CJ Jordan,Right-arm fast-medium,4-Oct-88,England,1,High-Variance / Death Options
+274,403,318,15,11,135,53.0,7.6,36.64,28.91,42.45,AC Thomas,Right-arm fast-medium,9-Feb-77,England,0,Economical Restrictors
+210,540,356,18,11,130,59.33,9.1,49.09,32.36,36.52,R McLaren,Right-arm medium-fast,9-Feb-83,South Africa,1,High-Variance / Death Options
+161,292,206,14,11,66,34.33,8.5,26.55,18.73,32.04,RS Bopara,Right-arm medium,4-May-85,England,1,High-Variance / Death Options
+362,350,236,19,11,75,39.33,8.9,31.82,21.45,31.78,DJG Sammy,Right-arm medium-fast,20-Dec-83,West Indies,1,High-Variance / Death Options
+398,368,246,13,10,71,41.0,8.98,36.8,24.6,28.86,J Suchith,Slow left-arm orthodox,16-Jan-94,India,1,High-Variance / Death Options
+458,275,192,8,10,85,32.0,8.59,27.5,19.2,44.27,TA Boult,Left-arm fast-medium,22-Jul-89,New Zealand,0,Economical Restrictors
+302,396,297,15,10,98,49.5,8.0,39.6,29.7,33.0,BA Bhatt,Slow left-arm orthodox,13-May-90,India,3,Balanced Support Bowlers
+22,347,239,14,9,88,39.83,8.71,38.56,26.56,36.82,JDP Oram,Right-arm fast-medium,28-Jul-78,New Zealand,1,High-Variance / Death Options
+349,295,265,12,9,136,44.17,6.68,32.78,29.44,51.32,R Rampaul,Right-arm fast-medium,15-Oct-84,West Indies,0,Economical Restrictors
+220,224,186,8,9,76,31.0,7.23,24.89,20.67,40.86,SE Bond,Right-arm fast,7-Jun-75,New Zealand,0,Economical Restrictors
+70,225,180,10,9,65,30.0,7.5,25.0,20.0,36.11,Shahid Afridi,Legbreak googly,1-Mar-80,Pakistan,3,Balanced Support Bowlers
+160,224,160,9,9,70,26.67,8.4,24.89,17.78,43.75,Kamran Khan,Left-arm medium-fast,10-Mar-91,India,0,Economical Restrictors
+286,313,264,12,9,106,44.0,7.11,34.78,29.33,40.15,AG Murtaza,Slow left-arm orthodox,1-Jan-90,India,0,Economical Restrictors
+387,235,150,7,9,55,25.0,9.4,26.11,16.67,36.67,BE Hendricks,Left-arm fast-medium,8-Jun-90,South Africa,1,High-Variance / Death Options
+451,468,383,17,8,194,63.83,7.33,58.5,47.88,50.65,BW Hilfenhaus,Right-arm fast-medium,15-Mar-83,Australia,0,Economical Restrictors
+314,421,357,19,8,139,59.5,7.08,52.62,44.62,38.94,Ankit Sharma,Slow left-arm orthodox,20-Apr-91,India,3,Balanced Support Bowlers
+409,194,138,7,8,44,23.0,8.43,24.25,17.25,31.88,MP Stoinis,Right-arm medium,16-Aug-89,Australia,1,High-Variance / Death Options
+58,276,216,11,8,85,36.0,7.67,34.5,27.0,39.35,SB Styris,Right-arm medium,10-Jul-75,New Zealand,3,Balanced Support Bowlers
+156,161,135,6,8,60,22.5,7.16,20.12,16.88,44.44,T Thushara,Left-arm fast-medium,1-Mar-81,Sri Lanka,0,Economical Restrictors
+1,362,277,20,8,82,46.17,7.84,45.25,34.62,29.6,SC Ganguly,Right-arm medium,8-Jul-72,India,1,High-Variance / Death Options
+48,322,229,19,8,70,38.17,8.44,40.25,28.62,30.57,AM Nayar,Right-arm medium,8-Oct-83,India,1,High-Variance / Death Options
+117,296,192,8,8,71,32.0,9.25,37.0,24.0,36.98,Mohammad Asif,Right-arm fast-medium,20-Dec-82,Pakistan,1,High-Variance / Death Options
+122,242,210,9,7,108,35.0,6.91,34.57,30.0,51.43,M Ntini,Right-arm fast,6-Jul-77,South Africa,0,Economical Restrictors
+167,205,151,10,7,46,25.17,8.15,29.29,21.57,30.46,PC Valthaty,Right-arm medium,7-Dec-83,India,1,High-Variance / Death Options
+435,236,132,6,7,34,22.0,10.73,33.71,18.86,25.76,P Amarnath,Right-arm medium,1-Jun-82,India,1,High-Variance / Death Options
+157,301,237,16,7,85,39.5,7.62,43.0,33.86,35.86,JD Ryder,Right-arm medium,6-Aug-84,New Zealand,3,Balanced Support Bowlers
+158,211,178,13,7,61,29.67,7.11,30.14,25.43,34.27,KP Pietersen,Right-arm offbreak,27-Jun-80,South Africa,3,Balanced Support Bowlers
+408,189,139,8,7,43,23.17,8.16,27.0,19.86,30.94,CR Brathwaite,Right-arm fast-medium,18-Jul-88,West Indies,1,High-Variance / Death Options
+439,200,150,7,7,61,25.0,8.0,28.57,21.43,40.67,AM Salvi,Right-arm medium,20-Oct-81,India,0,Economical Restrictors
+322,590,433,24,7,131,72.17,8.18,84.29,61.86,30.25,P Negi,Slow left-arm orthodox,6-Jan-93,India,1,High-Variance / Death Options
+321,684,549,23,7,217,91.5,7.48,97.71,78.43,39.53,Azhar Mahmood,Right-arm fast-medium,28-Feb-75,Pakistan,3,Balanced Support Bowlers
+418,241,171,10,7,58,28.5,8.46,34.43,24.43,33.92,M Ashwin,Legbreak googly,8-Sep-90,India,1,High-Variance / Death Options
+174,285,240,10,7,79,40.0,7.12,40.71,34.29,32.92,BAW Mendis,Right-arm offbreak,11-Mar-85,Sri Lanka,3,Balanced Support Bowlers
+244,471,289,16,7,96,48.17,9.78,67.29,41.29,33.22,A Mithun,Right-arm medium,25-Oct-89,India,1,High-Variance / Death Options
+233,290,219,10,7,75,36.5,7.95,41.43,31.29,34.25,J Theron,Right-arm medium-fast,24-Jul-85,South Africa,3,Balanced Support Bowlers
+115,209,139,10,6,41,23.17,9.02,34.83,23.17,29.5,RR Raje,Right-arm fast-medium,3-Sep-86,India,1,High-Variance / Death Options
+12,242,188,13,6,64,31.33,7.72,40.33,31.33,34.04,B Akhil,Right-arm medium-fast,7-Oct-77,India,3,Balanced Support Bowlers
+432,192,138,7,6,51,23.0,8.35,32.0,23.0,36.96,S Kaushik,Slow left-arm chinaman,7-Sep-95,India,1,High-Variance / Death Options
+178,197,150,11,6,44,25.0,7.88,32.83,25.0,29.33,TL Suman,Right-arm offbreak,15-Dec-83,India,1,High-Variance / Death Options
+243,261,205,13,6,88,34.17,7.64,43.5,34.17,42.93,VS Malik,Right-arm medium,9-May-83,India,0,Economical Restrictors
+413,236,187,11,6,55,31.17,7.57,39.33,31.17,29.41,KH Pandya,Slow left-arm orthodox,24-Mar-91,India,3,Balanced Support Bowlers
+41,235,136,15,6,45,22.67,10.37,39.17,22.67,33.09,V Sehwag,Right-arm offbreak,20-Oct-78,India,1,High-Variance / Death Options
+54,337,216,20,6,60,36.0,9.36,56.17,36.0,27.78,Y Venugopal Rao,Right-arm offbreak,26-Feb-82,India,1,High-Variance / Death Options
+283,281,194,11,6,52,32.33,8.69,46.83,32.33,26.8,J Syed Mohammad,Slow left-arm orthodox,3-Jun-83,India,1,High-Variance / Death Options
+278,223,174,8,6,60,29.0,7.69,37.17,29.0,34.48,S Randiv,Right-arm offbreak,30-Jan-85,Sri Lanka,3,Balanced Support Bowlers
+218,295,209,14,6,99,34.83,8.47,49.17,34.83,47.37,S Tyagi,Right-arm medium,17-Sep-87,India,0,Economical Restrictors
+368,296,209,11,6,73,34.83,8.5,49.33,34.83,34.93,S Kaul,Right-arm medium,19-May-90,India,1,High-Variance / Death Options
+4,473,318,26,5,93,53.0,8.92,94.6,63.6,29.25,DJ Hussey,Right-arm offbreak,15-Jul-77,Australia,1,High-Variance / Death Options
+135,364,273,25,5,83,45.5,8.0,72.8,54.6,30.4,TM Dilshan,Right-arm offbreak,14-Oct-76,Sri Lanka,1,High-Variance / Death Options
+391,306,216,11,5,84,36.0,8.5,61.2,43.2,38.89,JO Holder,Right-arm medium-fast,5-Nov-91,West Indies,1,High-Variance / Death Options
+372,217,132,11,5,49,22.0,9.86,43.4,26.4,37.12,CJ Anderson,Left-arm medium-fast,13-Dec-90,New Zealand,1,High-Variance / Death Options
+352,208,193,8,5,76,32.17,6.47,41.6,38.6,39.38,SMSM Senanayake,Right-arm offbreak,9-Feb-85,Sri Lanka,0,Economical Restrictors
+198,260,187,10,5,53,31.17,8.34,52.0,37.4,28.34,AB McDonald,Right-arm fast-medium,5-Jun-81,Australia,1,High-Variance / Death Options
+165,154,140,6,5,75,23.33,6.6,30.8,28.0,53.57,FH Edwards,Right-arm fast,6-Feb-82,West Indies,0,Economical Restrictors
+222,224,138,9,5,49,23.0,9.74,44.8,27.6,35.51,S Ladda,Legbreak,10-Jul-86,India,1,High-Variance / Death Options
+143,198,151,9,4,69,25.17,7.87,49.5,37.75,45.7,DP Vijaykumar,Right-arm medium,20-Oct-86,India,0,Economical Restrictors
+75,467,301,17,4,116,50.17,9.31,116.75,75.25,38.54,Pankaj Singh,Right-arm medium-fast,6-May-85,India,1,High-Variance / Death Options
+59,219,150,9,4,57,25.0,8.76,54.75,37.5,38.0,SB Bangar,Right-arm medium-fast,11-Oct-72,India,1,High-Variance / Death Options
+8,368,251,26,4,55,41.83,8.8,92.0,62.75,21.91,V Kohli,Right-arm medium,5-Nov-88,India,1,High-Variance / Death Options
+400,329,202,18,4,62,33.67,9.77,82.25,50.5,30.69,HH Pandya,Right-arm medium-fast,11-Oct-93,India,1,High-Variance / Death Options
+394,226,169,13,4,48,28.17,8.02,56.5,42.25,28.4,DJ Hooda,Right-arm offbreak,19-Apr-95,India,1,High-Variance / Death Options
+425,154,144,8,4,59,24.0,6.42,38.5,36.0,40.97,J Yadav,Right-arm offbreak,22-Jan-90,India,0,Economical Restrictors
+294,222,156,8,4,68,26.0,8.54,55.5,39.0,43.59,P Parameswaran,Left-arm medium,30-May-85,India,0,Economical Restrictors
+275,218,153,15,4,43,25.5,8.55,54.5,38.25,28.1,JEC Franklin,Left-arm medium,7-Nov-80,New Zealand,1,High-Variance / Death Options
+325,388,268,20,4,87,44.67,8.69,97.0,67.0,32.46,A Ashish Reddy,Right-arm medium,24-Feb-91,India,1,High-Variance / Death Options
+335,242,234,12,4,105,39.0,6.21,60.5,58.5,44.87,A Chandila,Right-arm offbreak,5-Dec-83,India,0,Economical Restrictors
+366,271,198,11,4,62,33.0,8.21,67.75,49.5,31.31,Parvez Rasool,Right-arm offbreak,13-Feb-89,India,1,High-Variance / Death Options
+446,195,155,8,4,68,25.83,7.55,48.75,38.75,43.87,Anand Rajan,Right-arm medium,17-Apr-87,India,0,Economical Restrictors
+305,354,210,25,3,60,35.0,10.11,118.0,70.0,28.57,GJ Maxwell,Right-arm offbreak,14-Oct-88,Australia,1,High-Variance / Death Options
+181,280,221,13,3,75,36.83,7.6,93.33,73.67,33.94,KP Appanna,Slow left-arm orthodox,20-Dec-88,India,3,Balanced Support Bowlers
+209,232,139,14,3,31,23.17,10.01,77.33,46.33,22.3,R Sathish,Right-arm medium,14-Jan-81,India,1,High-Variance / Death Options
+342,202,126,7,2,50,21.0,9.62,101.0,63.0,39.68,R Shukla,Right-arm medium,28-Aug-90,India,1,High-Variance / Death Options
+297,319,254,13,1,116,42.33,7.54,319.0,254.0,45.67,AA Chavan,Slow left-arm orthodox,28-Oct-85,India,0,Economical Restrictors
+307,244,201,9,0,80,33.5,7.28,,,39.8,MN Samuels,Right-arm offbreak,5-Feb-81,West Indies,0,Economical Restrictors
+326,289,211,9,0,82,35.17,8.22,,,38.86,V Pratap Singh,Right-arm medium,3-May-92,India,1,High-Variance / Death Options
