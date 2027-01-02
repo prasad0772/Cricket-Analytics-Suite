@@ -125,14 +125,6 @@ graphify update . --force                   # Rebuild knowledge graph in graphif
 
 ---
 
-## Resume Highlights
-
-- Built a modular, containerized cricket analytics platform (**Python, scikit-learn, FastAPI, Streamlit, Docker**) featuring leakage-free T20I score prediction (`GroupShuffleSplit` + 5-fold `GroupKFold`, Optuna TPE, CQR intervals, SHAP explanations) and 2nd-innings IPL win probability (`0.8636` ROC-AUC, `79.3%` accuracy across 111 unseen matches).
-- Engineered rule-compliant IPL analytics over **136,522 deliveries (577 matches)** — K-Means + GMM soft archetypes, phase splits, head-to-head matchups, cosine-similarity scouting, and an exact **MILP Dream XI optimizer** (`scipy.optimize.milp`).
-- Enforced production hygiene with **Pandera** validation (`8/8` CSVs), ZIP-slip-safe Cricsheet ingestion, **pytest** (`18` tests), **Ruff**, **Bandit** (`0` findings), **GitHub Actions CI**, and a **Graphify** knowledge graph (`357` nodes, `746` edges, `17` communities, `0` import cycles).
-
----
-
 ## Author & Attribution
 
 - **Author:** K Omkar Prasad
